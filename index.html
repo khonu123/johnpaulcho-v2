@@ -3,6 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
+<meta name="referrer" content="no-referrer"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="noindex, nofollow" name="robots"/>
 <meta content="Practical, experience-led F&amp;B and hospitality advisory from Cho Chong Gee, with more than 30 years of hands-on work across Malaysia, Beijing and Shanghai." name="description"/>
@@ -13,11 +14,11 @@
 <meta content="summary" name="twitter:card"/>
 <meta content="Cho Chong Gee | F&amp;B &amp; Hospitality Advisory" name="twitter:title"/>
 <meta content="Practical F&amp;B and hospitality advisory grounded in more than 30 years of hands-on work." name="twitter:description"/>
-<meta content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; form-action 'self';" http-equiv="Content-Security-Policy"/>
+<meta content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'none';" http-equiv="Content-Security-Policy"/>
 <link href="./assets/images/favicon.png" rel="icon" type="image/png"/>
 <title>Cho Chong Gee | F&amp;B &amp; Hospitality Advisory</title>
-<link href="style.css?v=2.4.3" rel="stylesheet"/>
-<script defer="" src="script.js?v=2.4.1"></script>
+<link href="style.css?v=2.4.4" rel="stylesheet"/>
+<script defer="" src="script.js?v=2.4.4"></script>
 </head>
 <body>
 <header class="site-header">
@@ -42,9 +43,9 @@
 </button>
 <div aria-label="Language options" class="language-menu" hidden="" id="language-menu" role="group">
 <button aria-pressed="true" class="language-option" lang="en" type="button">English · EN</button>
-<button aria-pressed="false" class="language-option" lang="ms" type="button">Bahasa Melayu · BM · English content</button>
-<button aria-pressed="false" class="language-option" lang="zh" type="button">Simplified Chinese · 简体中文 · English content</button>
-<button aria-pressed="false" class="language-option" lang="my" type="button">Burmese · မြန်မာ · English content</button>
+<button aria-pressed="false" class="language-option" lang="ms" type="button" disabled aria-disabled="true">Bahasa Melayu · BM · English content</button>
+<button aria-pressed="false" class="language-option" lang="zh" type="button" disabled aria-disabled="true">Simplified Chinese · 简体中文 · English content</button>
+<button aria-pressed="false" class="language-option" lang="my" type="button" disabled aria-disabled="true">Burmese · မြန်မာ · English content</button>
 </div>
 </div>
 </div>
@@ -130,7 +131,7 @@ From Doing the Work</h1></div><div class="hero-copy">
 <a class="button" href="tel:+601125021346">Phone</a>
 </div>
 </div>
-<form class="contact-form" id="project-inquiry-form">
+<form class="contact-form" id="project-inquiry-form" method="post">
 <label for="contact-name"><span data-content="contact.fields.name">Name</span><input autocomplete="name" id="contact-name" maxlength="120" name="name" required="" type="text"/></label>
 <label for="contact-channel"><span data-content="contact.fields.contact">Email</span><input autocomplete="email" id="contact-channel" maxlength="254" name="contact" required="" type="email"/></label>
 <label for="contact-organization"><span data-content="contact.fields.organization">Business / Project</span><input autocomplete="organization" id="contact-organization" maxlength="160" name="organization" type="text"/></label>
@@ -146,8 +147,10 @@ From Doing the Work</h1></div><div class="hero-copy">
 </div>
 </fieldset>
 <label for="contact-message"><span data-content="contact.fields.message">Message</span><textarea id="contact-message" maxlength="2000" name="message" required="" rows="4"></textarea></label>
-<button class="button button-primary" data-content="contact.submit" type="submit">Continue to WhatsApp</button>
-<p aria-live="polite" class="form-note" id="form-status" role="status"></p>
+<button class="button button-primary" data-content="contact.submit" type="submit" disabled>Continue to WhatsApp</button>
+<p class="form-note">Your details will be included in a WhatsApp or email draft for your review. Nothing is sent automatically.</p>
+<p aria-live="polite" class="form-note" id="form-status" role="status">Loading contact options...</p>
+<noscript><p>Enable JavaScript to use this form, or contact us directly.</p></noscript>
 </form>
 </div>
 </section>

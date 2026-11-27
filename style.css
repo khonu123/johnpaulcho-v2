@@ -1097,5 +1097,11 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 
 /* Hero typography: one role line and three headline lines. */
 .hero-heading{container-type:inline-size}
-.hero .professional-roles{white-space:nowrap;overflow-wrap:normal;letter-spacing:0;font-size:clamp(.42rem,2.05cqi,.82rem);line-height:1.5}
+.hero .professional-roles{white-space:nowrap;overflow-wrap:normal;letter-spacing:0;font-size:clamp(.35rem,1.95cqi,.82rem);line-height:1.5}
 .hero-heading h1{white-space:pre;overflow-wrap:normal;text-wrap:initial;font-size:clamp(1.2rem,8cqi,3.35rem);line-height:1.15;letter-spacing:-.035em}
+
+/* Audit: focus and touch targets, preserve the approved hero line breaks. */
+.contact-form button:disabled,.language-option:disabled{cursor:not-allowed;opacity:.65}
+.contact-form input,.contact-form textarea{font-size:1rem}
+.interest-option,.language-option,.contact-menu-link{min-height:48px}
+@media(max-width:768px){.nav-toggle,.theme-toggle,.language-trigger,.contact-toggle,#main-navigation a{min-height:48px}}

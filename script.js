@@ -106,7 +106,7 @@
   };
 
   function createNavigationIcon(label) {
-    const definition = navigationIcons[label];
+    const definition = Object.hasOwn(navigationIcons, label) ? navigationIcons[label] : null;
     if (!definition) return null;
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("class", "nav-icon");
@@ -124,9 +124,10 @@
   function renderNavigation(container, links) {
     container.replaceChildren();
     const order = new Map(navigationOrder.map(function (label, index) { return [label, index]; }));
-    links.slice().sort(function (a, b) {
+    links.filter(function (item) { return item && typeof item.label === "string"; }).sort(function (a, b) {
       return (order.get(a.label) ?? Number.MAX_SAFE_INTEGER) - (order.get(b.label) ?? Number.MAX_SAFE_INTEGER);
     }).forEach(function (item) {
+      if (!item || typeof item.label !== "string" || typeof item.href !== "string" || !/^#[A-Za-z][A-Za-z0-9_-]*$/.test(item.href) || !document.getElementById(item.href.slice(1))) return;
       const link = make("a");
       link.href = item.href;
       const icon = createNavigationIcon(item.label);
@@ -267,7 +268,7 @@
     if (!supported.some(function (language) { return language.code === "en"; })) return;
 
     const currentCode = code.dataset.selectedLanguage || "en";
-    const selected = supported.find(function (language) { return language.code === currentCode; }) ||
+    const selected = supported.find(function (language) { return language.code === currentCode && (language.code === "en" || language.enabled === true && language.translated === true); }) ||
       supported.find(function (language) { return language.code === "en"; });
     code.dataset.selectedLanguage = selected.code;
     code.textContent = selected.label;
@@ -277,12 +278,12 @@
     supported.forEach(function (language) {
       const isSelected = language.code === selected.code;
       const hasTranslation = language.code === "en" || language.enabled === true && language.translated === true;
-      const label = language.name + " · " + language.label + (hasTranslation ? "" : " · English content");
+      const label = language.name + " · " + language.label + (hasTranslation ? "" : " - Coming soon");
       const option = make("button", "language-option", label);
       option.type = "button";
       option.lang = language.code === "bm" ? "ms" : language.code;
-      option.disabled = false;
-      option.setAttribute("aria-disabled", "false");
+      option.disabled = !hasTranslation;
+      option.setAttribute("aria-disabled", String(!hasTranslation));
       option.setAttribute("aria-pressed", String(isSelected));
       option.addEventListener("click", function () {
         code.dataset.selectedLanguage = language.code;
@@ -292,6 +293,7 @@
           button.setAttribute("aria-pressed", String(button === option));
         });
         close();
+        trigger.focus({ preventScroll: true });
       });
       menu.append(option);
     });
@@ -560,7 +562,9 @@
   function setupInquiryForm(data) {
     const form = document.getElementById("project-inquiry-form");
     const status = document.getElementById("form-status");
-    if (!form) return;
+    if (!form || !status) return;
+    const submit = form.querySelector("button[type=submit]");
+    if (!submit) return;
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       if (!form.reportValidity()) return;
@@ -589,6 +593,8 @@
         status.textContent = "Your email app is opening with the inquiry details.";
       }
     });
+    submit.disabled = !(whatsappNumberFromContact(data.contact) || safeEmail(data.contact.email));
+    status.textContent = submit.disabled ? "Contact options unavailable. Please use the direct contact details." : "";
   }
 
   async function loadSiteContent() {
@@ -598,13 +604,14 @@
       if (!response.ok) throw new Error("Content request failed");
       const data = await response.json();
       const page = data.homepage;
+      if (!data.brand || !data.contact || !page || !page.hero || !page.advisory || !page.digital || !page.culturalKitchen || !page.principal || !page.contact || !Array.isArray(page.navigation) || !Array.isArray(page.advisory.services) || !Array.isArray(page.digital.modules) || !Array.isArray(page.culturalKitchen.offerings) || !Array.isArray(page.contact.interests) || !Array.isArray(data.localization?.availableLanguages)) throw new Error("Invalid site content");
 
       document.querySelectorAll("[data-brand-name]").forEach(function (node) { node.textContent = data.brand.name; });
       document.querySelectorAll("[data-brand-short]").forEach(function (node) { node.textContent = data.brand.shortName; });
       document.querySelectorAll("[data-content]").forEach(function (node) {
         const path = node.dataset.content.split(".");
         let value = page;
-        path.forEach(function (part) { value = value && value[part]; });
+        path.forEach(function (part) { value = value && Object.hasOwn(value, part) ? value[part] : undefined; });
         if (typeof value === "string") node.textContent = value;
       });
 
@@ -623,6 +630,8 @@
       if (status) status.textContent = "Website content loaded.";
     } catch (error) {
       if (status) status.textContent = "Some page content could not load. Refresh the preview to try again.";
+      const formStatus = document.getElementById("form-status");
+      if (formStatus) formStatus.textContent = "Contact form unavailable. Please use the direct contact details.";
       console.error("Unable to load the staged website content.");
     }
   }
