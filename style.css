@@ -982,3 +982,5 @@ dialog,
 .archive-grid figcaption{padding:.65rem .8rem;font-size:.85rem;color:var(--ink-soft)}
 @media(min-width:48rem){.archive-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:30rem){.hero-copy .button{display:flex;width:100%;margin:.5rem 0}.archive-grid figcaption{font-size:.8rem}}
+
+.profile-stories{display:grid;gap:1.25rem;margin-top:2rem}.profile-story{padding:clamp(1.1rem,3vw,2rem);background:var(--surface);border:1px solid var(--line);border-radius:1rem}.profile-story h3{font-family:Georgia,serif;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-top:0}.client-method{padding-inline-start:1.3rem}.client-method li{margin-bottom:.8rem}.career-timeline p{margin:0 0 1rem}.profile-intro{color:var(--ink-soft)}
