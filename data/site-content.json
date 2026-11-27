@@ -65,6 +65,10 @@
         "href": "#cultural-kitchen"
       },
       {
+        "label": "Useful Links",
+        "href": "#useful-links"
+      },
+      {
         "label": "Contact",
         "href": "#contact"
       }
@@ -258,7 +262,8 @@
         }
       ],
       "submit": "Continue to WhatsApp"
-    }
+    },
+    "usefulLinks": []
   },
   "contact": {
     "whatsapp": "https://wa.me/601125021346",

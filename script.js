@@ -75,10 +75,14 @@
     "About",
     "Case Studies",
     "Media & Press",
+    "Useful Links",
     "Contact"
   ];
 
   const navigationIcons = {
+    "Useful Links": [
+      ["path", {d:"M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"}]
+    ],
     "Services": [
       ["rect", {x:"3.5",y:"8",width:"17",height:"12",rx:"1.5"}],
       ["path", {d:"M8 8V6.5A1.5 1.5 0 0 1 9.5 5h5A1.5 1.5 0 0 1 16 6.5V8M3.5 13h17M10 13v2h4v-2"}]
@@ -130,6 +134,31 @@
       link.append(document.createTextNode(item.label));
       container.append(link);
     });
+  }
+
+  function renderUsefulLinks(entries) {
+    const list = document.getElementById("useful-links-list");
+    const empty = document.getElementById("useful-links-empty");
+    if (!list || !empty) return;
+    list.replaceChildren();
+    const seen = new Set();
+    for (const entry of Array.isArray(entries) ? entries : []) {
+      if (!entry || typeof entry.title !== "string" || !entry.title.trim()) continue;
+      let url;
+      try { url = new URL(String(entry.url || "")); } catch (_) { continue; }
+      if (url.protocol !== "https:" || url.username || url.password || url.port || seen.has(url.href)) continue;
+      seen.add(url.href);
+      const item = make("li", "useful-link-card");
+      const a = make("a", "", entry.title.trim());
+      a.href = url.href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      item.append(a);
+      if (typeof entry.description === "string" && entry.description.trim()) item.append(make("p", "", entry.description.trim()));
+      list.append(item);
+    }
+    list.hidden = !list.childElementCount;
+    empty.hidden = !!list.childElementCount;
   }
 
   function renderAdvisory(container, services) {
@@ -583,6 +612,7 @@
       renderAdvisory(document.getElementById("advisory-services"), page.advisory.services);
       renderDigitalModules(document.getElementById("digital-modules"), page.digital.modules);
       renderOfferings(document.getElementById("culinary-offerings"), page.culturalKitchen.offerings);
+      renderUsefulLinks(page.usefulLinks);
       renderPlaceholder("#hero-placeholder", page.hero.image);
       renderPlaceholder("#portrait-placeholder", page.principal.portrait);
       renderPlaceholder("#kitchen-placeholder", page.culturalKitchen.image);
