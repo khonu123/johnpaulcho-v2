@@ -1094,3 +1094,8 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 .client-method-section{margin-top:1.25rem}
 .education-section,.useful-links-section{padding-block:clamp(1.5rem,3.5vw,2.75rem)}
 @media(min-width:900px){.section{padding-block:clamp(3rem,5vw,4.25rem)}.education-section,.useful-links-section{padding-block:2.5rem}}
+
+/* Hero typography: one role line and three headline lines. */
+.hero-heading{container-type:inline-size}
+.hero .professional-roles{white-space:nowrap;overflow-wrap:normal;letter-spacing:0;font-size:clamp(.42rem,2.05cqi,.82rem);line-height:1.5}
+.hero-heading h1{white-space:pre;overflow-wrap:normal;text-wrap:initial;font-size:clamp(1.2rem,8cqi,3.35rem);line-height:1.15;letter-spacing:-.035em}
