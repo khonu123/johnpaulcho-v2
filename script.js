@@ -71,8 +71,8 @@
 
   const navigationOrder = [
     "Home",
-    "About",
     "Services",
+    "About",
     "Case Studies",
     "Media & Press",
     "Contact"
@@ -150,7 +150,7 @@
       card.append(make("span", "card-index", "0" + (index + 1)));
       card.append(make("h3", "", module.title));
       card.append(make("p", "", module.description));
-      card.append(make("span", "status-badge", module.status));
+      if (module.status) card.append(make("span", "status-badge", module.status));
       if (module.linkUrl) {
         const linkUrl = safeExternalUrl(module.linkUrl, module.allowedHosts || []);
         if (linkUrl) {
@@ -170,7 +170,7 @@
     offerings.forEach(function (offer) {
       const item = make("li", "offering-card");
       item.append(make("h3", "", offer.title));
-      item.append(make("p", "", offer.description));
+      if (offer.description) item.append(make("p", "", offer.description));
       if (offer.url && offer.linkLabel) {
         const linkUrl = safeExternalUrl(offer.url, ["www.youtube.com", "youtube.com", "english.cctv.com", "www.wallpaper.com", "news.cgtn.com"]);
         if (linkUrl) {

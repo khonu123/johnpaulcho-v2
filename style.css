@@ -984,3 +984,18 @@ dialog,
 @media(max-width:30rem){.hero-copy .button{display:flex;width:100%;margin:.5rem 0}.archive-grid figcaption{font-size:.8rem}}
 
 .profile-stories{display:grid;gap:1.25rem;margin-top:2rem}.profile-story{padding:clamp(1.1rem,3vw,2rem);background:var(--surface);border:1px solid var(--line);border-radius:1rem}.profile-story h3{font-family:Georgia,serif;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-top:0}.client-method{padding-inline-start:1.3rem}.client-method li{margin-bottom:.8rem}.career-timeline p{margin:0 0 1rem}.profile-intro{color:var(--ink-soft)}
+
+/* Professional profile editorial layout */
+.story-photo{margin:0;min-width:0;max-width:100%;overflow:hidden}
+.story-photo img{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px}
+.story-photo figcaption{font-size:.85rem;line-height:1.5;padding:.6rem 0;opacity:.8}
+.hero-grid>.story-photo{max-width:360px;justify-self:center;width:100%}
+.profile-text-only{display:block!important;max-width:900px;margin-inline:auto}
+.profile-text-only .story-photo{max-width:480px;margin:1.5rem auto}
+.profile-story .story-photo{max-width:640px;margin:1.5rem auto}
+.client-method-section{margin-top:2rem}
+.education-section .wrap{max-width:900px}
+@media(max-width:600px){.hero-grid>.story-photo{max-width:260px}.profile-story,.team-card{min-width:0;overflow-wrap:anywhere}.story-photo{width:100%}}
+
+/* PDF editorial photographs */
+.profile-photo-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin:1.25rem 0;align-items:start}.profile-photo-grid .story-photo{margin:0 auto;width:100%;max-width:100%}.profile-photo-grid img{max-height:420px;object-fit:contain}.profile-story>.story-photo{max-width:480px;margin-inline:auto}.hero-grid>.story-photo img{max-height:540px;object-fit:contain}@media(min-width:700px){.profile-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}}

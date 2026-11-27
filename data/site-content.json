@@ -49,12 +49,12 @@
         "href": "#home"
       },
       {
-        "label": "About",
-        "href": "#about"
-      },
-      {
         "label": "Services",
         "href": "#advisory"
+      },
+      {
+        "label": "About",
+        "href": "#about"
       },
       {
         "label": "Case Studies",
@@ -70,17 +70,17 @@
       }
     ],
     "hero": {
-      "eyebrow": "F&B Entrepreneur • Hospitality Consultant • Concept Developer • Mentor",
-      "headline": "F&B & Hospitality Mentorship That Comes From Doing the Work",
+      "eyebrow": "F&B ENTREPRENEUR • HOSPITALITY CONSULTANT • CONCEPT DEVELOPER • MENTOR",
+      "headline": "CHO CHONG GEE",
       "subheadline": "Turning experience into practical advice for F&B and hospitality businesses.",
       "lead": "Cho Chong Gee is a Malaysian entrepreneur whose career has combined F&B operations, hospitality, concept development, design, place-making and business development across Malaysia and China. With more than three decades of hands-on experience, he is now opening a new chapter focused on selected consulting, advisory, mentoring and partnership opportunities.",
       "trackRecord": "",
       "valueStatement": "",
       "image": {
-        "path": "assets/images/archive-03.webp",
-        "width": 1600,
-        "height": 893,
-        "label": "Food + Place + People + Experience",
+        "path": "assets/images/pdf-profile-portrait.webp",
+        "width": 1108,
+        "height": 1250,
+        "label": "Professional profile portrait",
         "available": true
       },
       "cta": "Book a Discovery Call",
@@ -124,20 +124,20 @@
       "modules": [
         {
           "title": "Malaysia",
-          "description": "Kapitan Club ? Chilli Food Court, Isetan Lot 10 ? Vietnam House ? LaChine ? Caf? Gallerie",
-          "status": "Selected works",
+          "description": "Kapitan Club • Chilli Food Court, Isetan Lot 10 • Vietnam House • LaChine • Café Gallerie",
+          "status": "",
           "requestDemo": false
         },
         {
           "title": "Beijing",
-          "description": "Caf? Sambal ? Bed Bar ? 3 + 1 Bedrooms ? Paper",
-          "status": "Selected works",
+          "description": "Café Sambal • Bed Bar • 3 + 1 Bedrooms • Paper",
+          "status": "",
           "requestDemo": false
         },
         {
           "title": "Shanghai",
-          "description": "Caf? Sambal",
-          "status": "Selected works",
+          "description": "Café Sambal",
+          "status": "",
           "requestDemo": false
         }
       ],
@@ -145,14 +145,14 @@
         {
           "title": "The Beijing Chapter",
           "paragraphs": [
-            "Caf? Sambal became the defining Beijing chapter. The restaurant brought Malaysian food into the character of an old Beijing hutong courtyard. Independent coverage later described it as Cho's first Malaysian restaurant in China and connected it with the later Bed Bar, Paper and 3 + 1 Bedrooms projects.",
+            "Café Sambal became the defining Beijing chapter. The restaurant brought Malaysian food into the character of an old Beijing hutong courtyard. Independent coverage later described it as Cho's first Malaysian restaurant in China and connected it with the later Bed Bar, Paper and 3 + 1 Bedrooms projects.",
             "In his Wallpaper* interview, Cho described a simple philosophy: create a place where he, his friends and family would genuinely enjoy spending time, make it special and unique, fit it to its surroundings, and hold the food to his own standards."
           ]
         },
         {
-          "title": "Caf? Sambal ? A Case Study in Place-Making",
+          "title": "Café Sambal — A Case Study in Place-Making",
           "paragraphs": [
-            "The idea was not to transplant a Malaysian restaurant into Beijing as a generic ethnic concept. Caf? Sambal placed Malaysian food inside the character of an old hutong environment. The setting, food, interior, service and social atmosphere were designed to reinforce one another.",
+            "The idea was not to transplant a Malaysian restaurant into Beijing as a generic ethnic concept. Café Sambal placed Malaysian food inside the character of an old hutong environment. The setting, food, interior, service and social atmosphere were designed to reinforce one another.",
             "Contemporary travel coverage praised the courtyard setting, the combination of antique and modern furnishings and signature Malaysian dishes. Later coverage of the Shanghai opening quoted Cho explaining Malaysian cuisine through its Malaysian Chinese, Malaysian Indian and Nyonya influences.",
             "The project demonstrates a principle that remains central to today's advisory work: the strongest F&B concepts are not just menus; they are complete experiences with a clear identity."
           ]
@@ -168,39 +168,39 @@
     "culturalKitchen": {
       "eyebrow": "Selected Interviews, Videos & Press",
       "title": "Selected Video / Media Links",
-      "framing": "Selected coverage of Cho Chong Gee’s work in Beijing and Malaysian cuisine.",
+      "framing": "",
       "offerings": [
         {
-          "title": "YouTube Feature — 18 Years of a Malaysian in Beijing",
-          "description": "A feature on Cho Chong Gee’s years in Beijing.",
+          "title": "18 Years of a Malaysian in Beijing — YouTube",
+          "description": "",
           "linkLabel": "Watch on YouTube",
           "url": "https://www.youtube.com/watch?v=WMZ_hc4nLkE"
         },
         {
           "title": "CCTV English — Rediscovering China / Shichahai",
-          "description": "CCTV English feature on Shichahai.",
+          "description": "",
           "linkLabel": "Read on CCTV English",
           "url": "https://english.cctv.com/program/RediscoveringChina/20030808/100631.shtml"
         },
         {
-          "title": "Wallpaper* Magazine — Q&A: Cho Chong Gee",
-          "description": "Interview with Cho Chong Gee.",
+          "title": "Wallpaper* — Q&A: Cho Chong Gee",
+          "description": "",
           "linkLabel": "Read on Wallpaper*",
           "url": "https://www.wallpaper.com/design/qa-cho-chong-gee"
         },
         {
-          "title": "CGTN News — Exploring Malaysian fare in Beijing hutong",
-          "description": "CGTN coverage of Malaysian food in a Beijing hutong.",
+          "title": "CGTN — Exploring Malaysian fare in Beijing hutong",
+          "description": "",
           "linkLabel": "Read on CGTN",
           "url": "https://news.cgtn.com/news/2021-10-27/Exploring-Malaysian-fare-in-Beijing-hutong-14HJv6ennck/index.html"
         }
       ],
       "serviceNotice": "Tell me what you’re building. Whether you are refining a concept, reviewing an existing restaurant, or making an important decision about space, people or direction — start with a conversation.",
       "image": {
-        "path": "assets/images/archive-08.webp",
-        "width": 1194,
-        "height": 1600,
-        "label": "Selected Interviews, Videos & Press",
+        "path": "assets/images/press-feature.webp",
+        "width": 895,
+        "height": 1200,
+        "label": "Selected press archive",
         "available": true
       },
       "cta": "Book a Discovery Call"
@@ -209,9 +209,9 @@
       "eyebrow": "About",
       "title": "A Career Built Around Food, People & Place",
       "designation": "Cho Chong Gee",
-      "biography": "Malaysia. Cho began with small-scale food business and developed into increasingly ambitious F&B concepts. During the Kuala Lumpur years, selected concepts associated with his work included Kapitan Club, Chilli Food Court at Isetan Lot 10, Vietnam House, LaChine and Caf? Gallerie. Beijing. From 2001, he developed Caf? Sambal and a cluster of hospitality and design-led projects in the Dongcheng/Gulou hutong area. Caf? Sambal was followed by Bed Bar, 3 + 1 Bedrooms and Paper. Shanghai. Caf? Sambal later expanded to Shanghai, continuing the focus on Malaysian cuisine, contemporary presentation and a distinctive hospitality environment. Today. Cho is interested in using the practical lessons of those years to help owners and entrepreneurs think through concepts, operating decisions, customer experience and business direction.",
+      "biography": "Malaysia. Cho began with small-scale food business and developed into increasingly ambitious F&B concepts. During the Kuala Lumpur years, selected concepts associated with his work included Kapitan Club, Chilli Food Court at Isetan Lot 10, Vietnam House, LaChine and Café Gallerie. Beijing. From 2001, he developed Café Sambal and a cluster of hospitality and design-led projects in the Dongcheng/Gulou hutong area. Café Sambal was followed by Bed Bar, 3 + 1 Bedrooms and Paper. Shanghai. Café Sambal later expanded to Shanghai, continuing the focus on Malaysian cuisine, contemporary presentation and a distinctive hospitality environment. Today. Cho is interested in using the practical lessons of those years to help owners and entrepreneurs think through concepts, operating decisions, customer experience and business direction.",
       "teamTitle": "How I Work With Clients",
-      "teamDescription": "Listen first ? understand the owner's ambition, constraints and real business problem. Challenge constructively ? give an honest outside view without pretending there is one formula for every business. Connect the dots ? look at concept, food, space, people, service, pricing, operations and customer experience together. Keep it practical ? focus on decisions that can actually be implemented. Share the lessons ? bring both successes and mistakes from decades in the industry into the conversation.",
+      "teamDescription": "Listen first — understand the owner's ambition, constraints and real business problem. Challenge constructively — give an honest outside view without pretending there is one formula for every business. Connect the dots — look at concept, food, space, people, service, pricing, operations and customer experience together. Keep it practical — focus on decisions that can actually be implemented. Share the lessons — bring both successes and mistakes from decades in the industry into the conversation.",
       "portrait": {
         "path": "assets/images/archive-10.webp",
         "width": 1194,
@@ -223,7 +223,7 @@
     "contact": {
       "eyebrow": "Contact",
       "title": "Tell Me What You’re Building",
-      "intro": "A fuller evidence-based portfolio can be supplied for serious project discussions.",
+      "intro": "Tell me about your project and the decisions you are working through.",
       "fields": {
         "name": "Name",
         "contact": "Email",
