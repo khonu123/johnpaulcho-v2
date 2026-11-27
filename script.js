@@ -612,7 +612,15 @@
         const path = node.dataset.content.split(".");
         let value = page;
         path.forEach(function (part) { value = value && Object.hasOwn(value, part) ? value[part] : undefined; });
-        if (typeof value === "string") node.textContent = value;
+        if (typeof value === "string") {
+          const roles = node.classList.contains("professional-roles") ? value.split("\u2022").map(function (role) { return role.trim(); }) : [];
+          if (roles.length === 4) {
+            node.replaceChildren(
+              Object.assign(document.createElement("span"), { textContent: roles.slice(0, 2).join(" \u2022 ") }),
+              Object.assign(document.createElement("span"), { textContent: roles.slice(2).join(" \u2022 ") })
+            );
+          } else node.textContent = value;
+        }
       });
 
       renderNavigation(document.getElementById("main-navigation"), page.navigation);

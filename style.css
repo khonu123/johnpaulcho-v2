@@ -1105,3 +1105,11 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 .contact-form input,.contact-form textarea{font-size:1rem}
 .interest-option,.language-option,.contact-menu-link{min-height:48px}
 @media(max-width:768px){.nav-toggle,.theme-toggle,.language-trigger,.contact-toggle,#main-navigation a{min-height:48px}}
+
+/* Mobile professional roles: two equal, centered lines. */
+.hero .professional-roles span + span::before{content:" \2022 "}
+@media(max-width:768px){
+  .hero .professional-roles{white-space:normal;text-align:center;font-size:clamp(.68rem,3.05cqi,1rem);line-height:1.65;letter-spacing:0}
+  .hero .professional-roles span{display:block;white-space:nowrap}
+  .hero .professional-roles span + span::before{content:none}
+}
