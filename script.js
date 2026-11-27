@@ -2,7 +2,7 @@
   "use strict";
 
   const root = document.documentElement;
-  const themeKey = "sample-business-theme";
+  const themeKey = "johnpaulcho-theme";
   const themeMedia = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
   function validTheme(value) {

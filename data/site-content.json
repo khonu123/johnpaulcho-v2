@@ -8,20 +8,66 @@
     "defaultLanguage": "en",
     "fallbackLanguage": "en",
     "availableLanguages": [
-      {"code": "en", "label": "EN", "name": "English", "status": "active", "enabled": true, "translated": true},
-      {"code": "bm", "label": "BM", "name": "Bahasa Melayu", "status": "coming-soon-placeholder", "enabled": true, "translated": false},
-      {"code": "zh", "label": "简体中文", "name": "Simplified Chinese", "status": "coming-soon-placeholder", "enabled": true, "translated": false},
-      {"code": "my", "label": "မြန်မာ", "name": "Burmese", "status": "coming-soon-placeholder", "enabled": true, "translated": false}
+      {
+        "code": "en",
+        "label": "EN",
+        "name": "English",
+        "status": "active",
+        "enabled": true,
+        "translated": true
+      },
+      {
+        "code": "bm",
+        "label": "BM",
+        "name": "Bahasa Melayu",
+        "status": "coming-soon-placeholder",
+        "enabled": true,
+        "translated": false
+      },
+      {
+        "code": "zh",
+        "label": "简体中文",
+        "name": "Simplified Chinese",
+        "status": "coming-soon-placeholder",
+        "enabled": true,
+        "translated": false
+      },
+      {
+        "code": "my",
+        "label": "မြန်မာ",
+        "name": "Burmese",
+        "status": "coming-soon-placeholder",
+        "enabled": true,
+        "translated": false
+      }
     ]
   },
   "homepage": {
     "navigation": [
-      {"label": "Home", "href": "#home"},
-      {"label": "About", "href": "#about"},
-      {"label": "Services", "href": "#advisory"},
-      {"label": "Case Studies", "href": "#digital-apps"},
-      {"label": "Media & Press", "href": "#cultural-kitchen"},
-      {"label": "Contact", "href": "#contact"}
+      {
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Services",
+        "href": "#advisory"
+      },
+      {
+        "label": "Case Studies",
+        "href": "#digital-apps"
+      },
+      {
+        "label": "Media & Press",
+        "href": "#cultural-kitchen"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
     ],
     "hero": {
       "eyebrow": "F&B Entrepreneur • Hospitality Consultant • Concept Developer • Mentor",
@@ -30,7 +76,13 @@
       "lead": "Food + Place + People + Experience. Practical, honest, experience-led advice for F&B and hospitality owners, founders and teams — not a formula, but a second pair of eyes from someone who has built and operated real places.",
       "trackRecord": "Preview: Concept & positioning · Restaurant / F&B review · Site & space thinking · Customer experience · Mentoring & decision support · Partnership discussions.",
       "valueStatement": "Archive 1990s–2022: From early Malaysian food businesses to Café Sambal in Beijing, Bed Bar, 3+1 Bedrooms, Paper and the Shanghai chapter — the work spans three decades and two countries. “Create a place where he, his friends and family would genuinely enjoy spending time, make it special and unique, fit it to its surroundings, and hold the food to his own standards.” — Cho Chong Gee, Wallpaper* interview",
-      "image": {"path": "", "width": 1200, "height": 675, "label": "Food + Place + People + Experience", "available": false},
+      "image": {
+        "path": "assets/images/archive-03.webp",
+        "width": 1600,
+        "height": 893,
+        "label": "Food + Place + People + Experience",
+        "available": true
+      },
       "cta": "Book a Discovery Call",
       "secondaryCta": "Explore Advisory Services"
     },
@@ -39,26 +91,79 @@
       "title": "Selected Advisory, Mentoring & Partnership Support",
       "intro": "I work with owners, founders and teams who want a practical, experienced outside perspective. Engagements can be one-off reviews, ongoing mentoring, or selective project partnerships.",
       "services": [
-        {"title": "Concept & Positioning", "description": "Clarifying the idea, customer, proposition and reason for being. Good for new concepts, rebrands, repositioning, menu direction and identity."},
-        {"title": "Restaurant / F&B Review", "description": "A practical second opinion on what is working, what is missing and what should change. Good for existing restaurants, cafés, bars and hospitality venues."},
-        {"title": "Site & Space Thinking", "description": "Location, layout, atmosphere, customer flow and the relationship between space and concept. Good for site selection, interior direction, place-making and customer journey."},
-        {"title": "Customer Experience", "description": "Connecting food, service, design and hospitality into a more memorable proposition. Good for improving repeat visits, atmosphere, service culture and identity."},
-        {"title": "Mentoring & Decision Support", "description": "Sharing hard-earned lessons with owners, founders and teams facing important choices. Good for founders, operators, managers and next-generation leaders."},
-        {"title": "Partnership Discussions", "description": "Selective involvement where experience and hands-on perspective can make a difference. Good for projects that need experienced participation."}
+        {
+          "title": "Concept & Positioning",
+          "description": "Clarifying the idea, customer, proposition and reason for being. Good for new concepts, rebrands, repositioning, menu direction and identity."
+        },
+        {
+          "title": "Restaurant / F&B Review",
+          "description": "A practical second opinion on what is working, what is missing and what should change. Good for existing restaurants, cafés, bars and hospitality venues."
+        },
+        {
+          "title": "Site & Space Thinking",
+          "description": "Location, layout, atmosphere, customer flow and the relationship between space and concept. Good for site selection, interior direction, place-making and customer journey."
+        },
+        {
+          "title": "Customer Experience",
+          "description": "Connecting food, service, design and hospitality into a more memorable proposition. Good for improving repeat visits, atmosphere, service culture and identity."
+        },
+        {
+          "title": "Mentoring & Decision Support",
+          "description": "Sharing hard-earned lessons with owners, founders and teams facing important choices. Good for founders, operators, managers and next-generation leaders."
+        },
+        {
+          "title": "Partnership Discussions",
+          "description": "Selective involvement where experience and hands-on perspective can make a difference. Good for projects that need experienced participation."
+        }
       ]
     },
     "digital": {
       "eyebrow": "Selected Case Studies",
       "title": "Selected Case Studies",
-      "valueProposition": "Café Sambal became the defining Beijing chapter. It brought Malaysian food into the character of an old Beijing hutong courtyard. The setting, food, interior, service and social atmosphere were designed to reinforce one another. Authentic Malaysian classics and home-style dishes were presented with a clean, minimalist approach that matched the courtyard architecture.",
+      "valueProposition": "Selected projects across Malaysia and China, spanning restaurants, boutique hospitality, nightlife and design-led spaces.",
       "modules": [
-        {"title": "Café Sambal — A Case Study in Place-Making", "description": "Café Sambal brought Malaysian food into the character of an old Beijing hutong courtyard.", "status": "Beijing", "requestDemo": false},
-        {"title": "An Integrated Hutong Experience", "description": "The idea was not to transplant a Malaysian restaurant into Beijing as a generic ethnic concept. The setting, food, interior, service and social atmosphere reinforced one another.", "status": "Concept & Place", "requestDemo": false},
-        {"title": "Food Philosophy", "description": "Authentic Malaysian classics and home-style dishes, presented with the cleanest, most minimalist approach to match the courtyard architecture.", "status": "Food & Design", "requestDemo": false},
-        {"title": "Praise for Café Sambal", "description": "“Cho is a designer, an artist, a foodie and most of all, he’s a people person and a remarkable host.” “Lots of Beijing love stories started in Cafe Sambal.”", "status": "Café Sambal", "requestDemo": false},
-        {"title": "3+1 Bedrooms", "description": "Boutique hospitality in courtyard architecture.", "status": "Beijing", "requestDemo": false},
-        {"title": "Bed Bar", "description": "Hospitality and nightlife.", "status": "Beijing", "requestDemo": false},
-        {"title": "Paper and the Malaysia Years", "description": "Paper was a design-led creative space. Earlier Malaysia projects included Kapitan Club, Chilli Food Court at Isetan Lot 10, Vietnam House, LaChine and Café Gallerie.", "status": "Malaysia & China", "requestDemo": false}
+        {
+          "title": "Café Sambal — A Case Study in Place-Making",
+          "description": "A Malaysian dining concept developed in a Beijing hutong courtyard, with food, interior, service and atmosphere conceived as a connected experience.",
+          "status": "Beijing",
+          "requestDemo": false
+        },
+        {
+          "title": "An Integrated Hutong Experience",
+          "description": "Rather than transplanting a generic ethnic restaurant into Beijing, the concept responded to the character of its surroundings.",
+          "status": "Concept & Place",
+          "requestDemo": false
+        },
+        {
+          "title": "Food Philosophy",
+          "description": "Authentic Malaysian classics and home-style dishes presented with a minimalist approach suited to the courtyard architecture.",
+          "status": "Food & Design",
+          "requestDemo": false
+        },
+        {
+          "title": "Praise for Café Sambal",
+          "description": "“Cho is a designer, an artist, a foodie and most of all, he’s a people person and a remarkable host.” “Lots of Beijing love stories started in Cafe Sambal.”",
+          "status": "Café Sambal",
+          "requestDemo": false
+        },
+        {
+          "title": "3+1 Bedrooms",
+          "description": "Boutique hospitality in courtyard architecture.",
+          "status": "Beijing",
+          "requestDemo": false
+        },
+        {
+          "title": "Bed Bar",
+          "description": "Hospitality and nightlife.",
+          "status": "Beijing",
+          "requestDemo": false
+        },
+        {
+          "title": "Paper and the Malaysia Years",
+          "description": "Paper was a design-led creative space. Earlier Malaysia projects included Kapitan Club, Chilli Food Court at Isetan Lot 10, Vietnam House, LaChine and Café Gallerie.",
+          "status": "Malaysia & China",
+          "requestDemo": false
+        }
       ]
     },
     "culturalKitchen": {
@@ -66,13 +171,39 @@
       "title": "Selected Interviews, Videos & Press",
       "framing": "Selected coverage of Cho Chong Gee’s work in Beijing and Malaysian cuisine.",
       "offerings": [
-        {"title": "YouTube Feature — 18 Years of a Malaysian in Beijing", "description": "A feature on Cho Chong Gee’s years in Beijing.", "linkLabel": "Watch on YouTube", "url": "https://www.youtube.com/watch?v=WMZ_hc4nLkE"},
-        {"title": "CCTV English — Rediscovering China / Shichahai", "description": "CCTV English feature on Shichahai.", "linkLabel": "Read on CCTV English", "url": "https://english.cctv.com/program/RediscoveringChina/20030808/100631.shtml"},
-        {"title": "Wallpaper* Magazine — Q&A: Cho Chong Gee", "description": "Interview with Cho Chong Gee.", "linkLabel": "Read on Wallpaper*", "url": "https://www.wallpaper.com/design/qa-cho-chong-gee"},
-        {"title": "CGTN News — Exploring Malaysian fare in Beijing hutong", "description": "CGTN coverage of Malaysian food in a Beijing hutong.", "linkLabel": "Read on CGTN", "url": "https://news.cgtn.com/news/2021-10-27/Exploring-Malaysian-fare-in-Beijing-hutong-14HJv6ennck/index.html"}
+        {
+          "title": "YouTube Feature — 18 Years of a Malaysian in Beijing",
+          "description": "A feature on Cho Chong Gee’s years in Beijing.",
+          "linkLabel": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=WMZ_hc4nLkE"
+        },
+        {
+          "title": "CCTV English — Rediscovering China / Shichahai",
+          "description": "CCTV English feature on Shichahai.",
+          "linkLabel": "Read on CCTV English",
+          "url": "https://english.cctv.com/program/RediscoveringChina/20030808/100631.shtml"
+        },
+        {
+          "title": "Wallpaper* Magazine — Q&A: Cho Chong Gee",
+          "description": "Interview with Cho Chong Gee.",
+          "linkLabel": "Read on Wallpaper*",
+          "url": "https://www.wallpaper.com/design/qa-cho-chong-gee"
+        },
+        {
+          "title": "CGTN News — Exploring Malaysian fare in Beijing hutong",
+          "description": "CGTN coverage of Malaysian food in a Beijing hutong.",
+          "linkLabel": "Read on CGTN",
+          "url": "https://news.cgtn.com/news/2021-10-27/Exploring-Malaysian-fare-in-Beijing-hutong-14HJv6ennck/index.html"
+        }
       ],
       "serviceNotice": "Tell me what you’re building. Whether you are refining a concept, reviewing an existing restaurant, or making an important decision about space, people or direction — start with a conversation.",
-      "image": {"path": "", "width": 1200, "height": 900, "label": "Selected Interviews, Videos & Press", "available": false},
+      "image": {
+        "path": "assets/images/archive-08.webp",
+        "width": 1194,
+        "height": 1600,
+        "label": "Selected Interviews, Videos & Press",
+        "available": true
+      },
       "cta": "Book a Discovery Call"
     },
     "principal": {
@@ -82,39 +213,70 @@
       "biography": "Cho began with small-scale food business in Malaysia and developed increasingly ambitious F&B concepts. During the Kuala Lumpur years, selected concepts associated with his work included Kapitan Club, Chilli Food Court at Isetan Lot 10, Vietnam House, LaChine and Café Gallerie. From 2001, he developed Café Sambal and a cluster of hospitality and design-led projects in the Dongcheng/Gulou hutong area. Café Sambal was followed by Bed Bar, 3+1 Bedrooms and Paper. Café Sambal later expanded to Shanghai, continuing the focus on Malaysian cuisine, contemporary presentation and a distinctive hospitality environment. Today, Cho is interested in using the practical lessons of those years to help owners and entrepreneurs think through concepts, operating decisions, customer experience and business direction.",
       "teamTitle": "Education & How I Work With Clients",
       "teamDescription": "Electrical Engineering degree — graduation confirmed 14 June 1981. MBA studies at Azusa Pacific University followed in the early 1980s. Listen first — understand the owner’s ambition, constraints and real business problem. Challenge constructively — give an honest outside view without pretending there is one formula for every business. Connect the dots — look at concept, food, space, people, service, pricing, operations and customer experience together. Keep it practical — focus on decisions that can actually be implemented. Share the lessons — bring both successes and mistakes from decades in the industry into the conversation.",
-      "portrait": {"path": "", "width": 600, "height": 750, "label": "A Career Built Around Food, People & Place", "available": false}
+      "portrait": {
+        "path": "assets/images/archive-10.webp",
+        "width": 1194,
+        "height": 1600,
+        "label": "A Career Built Around Food, People & Place",
+        "available": true
+      }
     },
     "contact": {
       "eyebrow": "Contact",
       "title": "Tell Me What You’re Building",
       "intro": "Whether you are refining a concept, reviewing an existing restaurant, or making an important decision about space, people or direction — start with a conversation.",
-      "fields": {"name": "Name", "contact": "Email", "organization": "Business / Project", "message": "Message"},
+      "fields": {
+        "name": "Name",
+        "contact": "Email",
+        "organization": "Business / Project",
+        "message": "Message"
+      },
       "interestsLabel": "What do you need help with?",
       "interests": [
-        {"value": "Concept & Positioning", "label": "Concept & Positioning"},
-        {"value": "Restaurant / F&B Review", "label": "Restaurant / F&B Review"},
-        {"value": "Site & Space Thinking", "label": "Site & Space Thinking"},
-        {"value": "Customer Experience", "label": "Customer Experience"},
-        {"value": "Mentoring & Decision Support", "label": "Mentoring & Decision Support"},
-        {"value": "Partnership Discussions", "label": "Partnership Discussions"}
+        {
+          "value": "Concept & Positioning",
+          "label": "Concept & Positioning"
+        },
+        {
+          "value": "Restaurant / F&B Review",
+          "label": "Restaurant / F&B Review"
+        },
+        {
+          "value": "Site & Space Thinking",
+          "label": "Site & Space Thinking"
+        },
+        {
+          "value": "Customer Experience",
+          "label": "Customer Experience"
+        },
+        {
+          "value": "Mentoring & Decision Support",
+          "label": "Mentoring & Decision Support"
+        },
+        {
+          "value": "Partnership Discussions",
+          "label": "Partnership Discussions"
+        }
       ],
-      "submit": "Send Message"
+      "submit": "Continue to WhatsApp"
     }
   },
   "contact": {
     "whatsapp": "https://wa.me/601125021346",
     "email": "chochonggee@gmail.com",
-    "telegram": "https://t.me/YOUR_TELEGRAM_USERNAME",
-    "facebook": "https://facebook.com/YOUR_PAGE_NAME",
+    "telegram": "",
+    "facebook": "",
     "instagram": "",
     "quickContactLabel": "Contact",
     "menuTitle": "Choose how to reach us",
-    "generalMessage": "Hello, I would like to discuss advisory, digital solutions, or a cultural kitchen collaboration.",
+    "generalMessage": "Hello, I would like to discuss F&B and hospitality advisory or mentoring.",
     "phone": "+60 11-2502 1346",
     "whatsapp_display": "+60 11-2502 1346"
   },
   "assets": {
     "images": {},
-    "fallback": {"type": "neutral-content-panel"}
+    "fallback": {
+      "type": "neutral-content-panel"
+    }
   }
 }
