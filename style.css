@@ -1109,7 +1109,7 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 /* Mobile professional roles: two equal, centered lines. */
 .hero .professional-roles span + span::before{content:" \2022 "}
 @media(max-width:768px){
-  .hero .professional-roles{white-space:normal;text-align:center;font-size:clamp(.68rem,3.05cqi,1rem);line-height:1.65;letter-spacing:0}
-  .hero .professional-roles span{display:block;white-space:nowrap}
+  .hero .professional-roles{white-space:normal;text-align:center;font-size:clamp(13px,4.2vw,18px);line-height:1.65;letter-spacing:-.015em;overflow:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .hero .professional-roles span{display:block;white-space:nowrap;width:135.135%;margin-inline:-17.5675%;transform:scaleX(.74);transform-origin:center}
   .hero .professional-roles span + span::before{content:none}
 }
