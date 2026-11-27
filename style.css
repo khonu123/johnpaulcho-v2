@@ -1083,3 +1083,14 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 .useful-link-card a{display:flex;align-items:center;min-height:3rem;color:var(--accent-dark);font-weight:700;text-underline-offset:.2em}
 .useful-link-card p{margin:.25rem 0 0}
 @media(min-width:700px){.useful-links-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Compact editorial rhythm: mobile first */
+.section{padding-block:clamp(2.25rem,5vw,4rem)}
+.hero{padding-block:clamp(1.75rem,4vw,3.75rem)}
+.section-heading{margin-bottom:clamp(1.15rem,3vw,1.8rem)}
+.profile-stories{gap:1rem;margin-top:1.25rem}
+.profile-story{margin-top:.75rem}
+.editorial-archive{margin-block:1.5rem;padding-top:1.2rem}
+.client-method-section{margin-top:1.25rem}
+.education-section,.useful-links-section{padding-block:clamp(1.5rem,3.5vw,2.75rem)}
+@media(min-width:900px){.section{padding-block:clamp(3rem,5vw,4.25rem)}.education-section,.useful-links-section{padding-block:2.5rem}}
