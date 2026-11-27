@@ -999,3 +999,6 @@ dialog,
 
 /* PDF editorial photographs */
 .profile-photo-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin:1.25rem 0;align-items:start}.profile-photo-grid .story-photo{margin:0 auto;width:100%;max-width:100%}.profile-photo-grid img{max-height:420px;object-fit:contain}.profile-story>.story-photo{max-width:480px;margin-inline:auto}.hero-grid>.story-photo img{max-height:540px;object-fit:contain}@media(min-width:700px){.profile-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}}
+
+/* Prominent professional designation on the home page */
+.hero .professional-roles{font-size:clamp(1rem,1.6vw,1.2rem);font-weight:800;line-height:1.65;letter-spacing:.035em;text-transform:uppercase;color:inherit;opacity:1;padding:.8rem 0;margin:.4rem 0 1.1rem;border-block:1px solid currentColor;overflow-wrap:break-word}
