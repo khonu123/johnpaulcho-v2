@@ -578,7 +578,7 @@
   async function loadSiteContent() {
     const status = document.getElementById("content-status");
     try {
-      const response = await fetch("./data/site-content.json?v=2.5.0", { cache: "no-store" });
+      const response = await fetch("./data/site-content.json?v=2.5.2", { cache: "no-store" });
       if (!response.ok) throw new Error("Content request failed");
       const data = await response.json();
       const page = data.homepage;
