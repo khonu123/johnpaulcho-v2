@@ -1109,3 +1109,7 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 /* Client-approved professional positioning; readable on mobile. */
 .hero .professional-roles{white-space:normal;text-transform:none;letter-spacing:0;font-size:clamp(1rem,2.5cqi,1.25rem);line-height:1.5}
 @media(max-width:768px){.hero .professional-roles{text-align:center;font-size:clamp(1rem,4.25vw,1.2rem);overflow-wrap:normal}}
+
+/* Contact options awaiting confirmed account URLs. */
+.contact-menu-link[aria-disabled="true"]{opacity:.7;cursor:default}
+.contact-menu-link[aria-disabled="true"]:hover{color:var(--ink);background:transparent}

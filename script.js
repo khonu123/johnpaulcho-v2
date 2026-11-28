@@ -382,7 +382,13 @@
       {label:"Facebook Page",href:facebookUrl},
       {label:"Instagram",href:instagramUrl}
     ].forEach(function (item) {
-      if (!item.href) return;
+      if (!item.href) {
+        const pending = make("span", "contact-menu-link", item.label);
+        pending.setAttribute("aria-disabled", "true");
+        pending.title = "Contact link awaiting confirmation";
+        list.append(pending);
+        return;
+      }
       const link = make("a", "contact-menu-link", item.label);
       link.href = item.href;
       link.target = "_blank";
