@@ -1106,10 +1106,6 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 .interest-option,.language-option,.contact-menu-link{min-height:48px}
 @media(max-width:768px){.nav-toggle,.theme-toggle,.language-trigger,.contact-toggle,#main-navigation a{min-height:48px}}
 
-/* Mobile professional roles: two equal, centered lines. */
-.hero .professional-roles span + span::before{content:" \2022 "}
-@media(max-width:768px){
-  .hero .professional-roles{white-space:normal;text-align:center;font-size:clamp(13px,4.2vw,18px);line-height:1.65;letter-spacing:-.015em;overflow:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-  .hero .professional-roles span{display:block;white-space:nowrap;width:135.135%;margin-inline:-17.5675%;transform:scaleX(.74);transform-origin:center}
-  .hero .professional-roles span + span::before{content:none}
-}
+/* Client-approved professional positioning; readable on mobile. */
+.hero .professional-roles{white-space:normal;text-transform:none;letter-spacing:0;font-size:clamp(1rem,2.5cqi,1.25rem);line-height:1.5}
+@media(max-width:768px){.hero .professional-roles{text-align:center;font-size:clamp(1rem,4.25vw,1.2rem);overflow-wrap:normal}}
