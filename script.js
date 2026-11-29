@@ -173,6 +173,11 @@
       const item = make("li", "offering-card");
       item.append(make("h3", "", offer.title));
       if (offer.description) item.append(make("p", "", offer.description));
+      if (typeof offer.highlightQuote === "string" && offer.highlightQuote.trim()) {
+        const excerpt = make("p", "press-highlight");
+        excerpt.append(make("mark", "", offer.highlightQuote));
+        item.append(excerpt);
+      }
       if (offer.url && offer.linkLabel) {
         const linkUrl = safeExternalUrl(offer.url, ["www.youtube.com", "youtube.com", "english.cctv.com", "www.wallpaper.com", "news.cgtn.com"]);
         if (linkUrl) {
@@ -578,7 +583,7 @@
   async function loadSiteContent() {
     const status = document.getElementById("content-status");
     try {
-      const response = await fetch("./data/site-content.json?v=2.5.2", { cache: "no-store" });
+      const response = await fetch("./data/site-content.json?v=2.5.3", { cache: "no-store" });
       if (!response.ok) throw new Error("Content request failed");
       const data = await response.json();
       const page = data.homepage;
