@@ -206,13 +206,26 @@
         "available": true
       },
       "cta": "Book a Discovery Call",
-      "featuredVideo": {
-        "title": "Café Sambal in Beijing",
-        "publisher": "The Star",
-        "url": "https://youtu.be/4k2VAiYRRkQ",
-        "id": "4k2VAiYRRkQ",
-        "thumbnail": "assets/images/star-cafe-sambal-beijing.jpg"
-      }
+      "featuredVideos": [
+        {
+          "id": "WMZ_hc4nLkE",
+          "title": "18 Years of a Malaysian in Beijing",
+          "publisher": "China Report ASEAN",
+          "url": "https://www.youtube.com/watch?v=WMZ_hc4nLkE",
+          "thumbnail": "assets/images/18-years-beijing.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "title": "Café Sambal in Beijing",
+          "publisher": "The Star",
+          "url": "https://youtu.be/4k2VAiYRRkQ",
+          "id": "4k2VAiYRRkQ",
+          "thumbnail": "assets/images/star-cafe-sambal-beijing.jpg",
+          "width": 320,
+          "height": 180
+        }
+      ]
     },
     "principal": {
       "eyebrow": "About",

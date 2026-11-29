@@ -194,17 +194,20 @@
     });
   }
 
-  const featuredPlay = document.getElementById("featured-video-play");
-  if (featuredPlay) featuredPlay.addEventListener("click", function () {
-    const frame = document.createElement("iframe");
-    frame.src = "https://www.youtube-nocookie.com/embed/4k2VAiYRRkQ?autoplay=1";
-    frame.title = "The Star: Cafe Sambal in Beijing";
-    frame.referrerPolicy = "strict-origin-when-cross-origin";
-    frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-    frame.allowFullscreen = true;
-    document.getElementById("featured-video-frame").replaceChildren(frame);
-    frame.focus();
-  }, { once: true });
+  document.querySelectorAll(".featured-video-play[data-video-id]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const id = button.dataset.videoId;
+      if (!["WMZ_hc4nLkE", "4k2VAiYRRkQ"].includes(id)) return;
+      const frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
+      frame.title = button.getAttribute("aria-label").replace(/^Play /, "");
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.allowFullscreen = true;
+      button.parentElement.replaceChildren(frame);
+      frame.focus();
+    }, { once: true });
+  });
 
   function renderPlaceholder(selector, image) {
     const wrapper = document.querySelector(selector);
@@ -595,7 +598,7 @@
   async function loadSiteContent() {
     const status = document.getElementById("content-status");
     try {
-      const response = await fetch("./data/site-content.json?v=2.6.0", { cache: "no-store" });
+      const response = await fetch("./data/site-content.json?v=2.6.2", { cache: "no-store" });
       if (!response.ok) throw new Error("Content request failed");
       const data = await response.json();
       const page = data.homepage;
