@@ -1168,3 +1168,13 @@ h2{font-size:clamp(1.85rem,4.5vw,2.9rem)}
 .featured-video-grid .featured-video-play-label{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:48px;height:48px;min-height:48px;padding:0;border-radius:50%;font-size:1rem;background:#171717d9}
 .featured-video-grid .featured-video>.request-demo-link{font-size:.85rem;font-weight:400;margin-top:.25rem}
 @media(min-width:768px){.featured-video-grid{gap:1.5rem}.featured-video-grid h3{min-height:1.4em}}
+
+/* Understated awards and media coverage within Media & Press. */
+.awards-coverage-wrap{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.awards-coverage{border-top:1px solid var(--line);padding-top:1.5rem;min-width:0}
+.awards-coverage h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:1rem}
+.awards-coverage-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem}
+.awards-coverage-grid h3{font-size:1.05rem;font-weight:600;margin-bottom:.55rem}
+.awards-coverage-grid ul{padding-inline-start:1.25rem;margin:0;line-height:1.75;overflow-wrap:anywhere}
+.awards-coverage-grid li+li{margin-top:.3rem}
+@media(min-width:768px){.awards-coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}}
