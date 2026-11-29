@@ -457,6 +457,7 @@
       const isOpen = Boolean(open && mobile.matches);
       nav.classList.toggle("is-open", isOpen);
       nav.setAttribute("aria-hidden", String(mobile.matches && !isOpen));
+      nav.inert = mobile.matches && !isOpen;
       toggle.setAttribute("aria-expanded", String(isOpen));
       toggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
       toggle.querySelector("span").textContent = isOpen ? "Close" : "Menu";
@@ -580,7 +581,7 @@
       const digits = whatsappNumberFromContact(data.contact);
       if (digits.length >= 8 && digits.length <= 15) {
         window.open(whatsappHref(digits, message), "_blank", "noopener,noreferrer");
-        status.textContent = "A WhatsApp draft is ready for you to review.";
+        status.textContent = "Review and send your draft in WhatsApp. If it did not open, please use the direct WhatsApp link.";
       } else {
         const email = safeEmail(data.contact.email);
         if (!email) {
@@ -626,7 +627,7 @@
       setupInquiryForm(data);
       if (status) status.textContent = "Website content loaded.";
     } catch (error) {
-      if (status) status.textContent = "Some page content could not load. Refresh the preview to try again.";
+      if (status) status.textContent = "Some page content could not load. Refresh the page to try again.";
       const formStatus = document.getElementById("form-status");
       if (formStatus) formStatus.textContent = "Contact form unavailable. Please use the direct contact details.";
       console.error("Unable to load the staged website content.");
