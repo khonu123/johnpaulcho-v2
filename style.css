@@ -1155,3 +1155,16 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 .featured-video-grid .featured-video{width:100%;max-width:none;margin:0}
 .featured-video-grid h3{font-size:clamp(1.15rem,2.5vw,1.5rem);margin:.25rem 0 .8rem}
 @media(min-width:768px){.featured-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.featured-video-grid h3{min-height:2.8em}}
+
+/* Quiet editorial typography and simple videos after the introduction. */
+.hero-heading h1{font-size:clamp(1.2rem,7.4cqi,3.1rem)}
+h2{font-size:clamp(1.85rem,4.5vw,2.9rem)}
+.profile-story h3,.editorial-archive h3,.client-method-section h3{font-size:clamp(1.35rem,2.7vw,1.95rem)}
+.featured-media-section{background:transparent;padding-block:clamp(1rem,2.5vw,1.75rem) clamp(1.5rem,3vw,2.5rem);border-bottom:1px solid var(--line);min-width:0}
+.featured-video-grid{gap:1.25rem}
+.featured-video-grid h3{font-family:inherit;font-size:clamp(1rem,1.8vw,1.16rem);font-weight:600;line-height:1.4;margin:.2rem 0 .55rem;min-height:0}
+.featured-video-grid .video-source{font-size:.85rem;font-weight:400;line-height:1.4;color:var(--ink-soft);margin:0}
+.featured-video-grid .featured-video-frame{border-radius:.5rem}
+.featured-video-grid .featured-video-play-label{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:48px;height:48px;min-height:48px;padding:0;border-radius:50%;font-size:1rem;background:#171717d9}
+.featured-video-grid .featured-video>.request-demo-link{font-size:.85rem;font-weight:400;margin-top:.25rem}
+@media(min-width:768px){.featured-video-grid{gap:1.5rem}.featured-video-grid h3{min-height:1.4em}}
