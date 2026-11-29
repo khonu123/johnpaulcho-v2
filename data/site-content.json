@@ -119,24 +119,18 @@
     },
     "digital": {
       "eyebrow": "Selected Case Studies",
-      "title": "Selected Works",
+      "title": "Selected Case Studies",
       "valueProposition": "",
       "modules": [
         {
           "title": "Malaysia",
-          "description": "Kapitan Club • Chilli Food Court, Isetan Lot 10 • Vietnam House • LaChine • Café Gallerie",
+          "description": "Kapitan Club restaurant and bar, Lebuh Ampang, Kuala Lumpur; Chilli Food Court at Isetan Lot 10; Vietnam House; LaChine; Café Gallerie; and other food-service ventures associated with Food Concept.",
           "status": "",
           "requestDemo": false
         },
         {
-          "title": "Beijing",
-          "description": "Café Sambal • Bed Bar • 3 + 1 Bedrooms • Paper",
-          "status": "",
-          "requestDemo": false
-        },
-        {
-          "title": "Shanghai",
-          "description": "Café Sambal",
+          "title": "China",
+          "description": "Café Sambal in Beijing, Shanghai and Tianjin; BED Tapas & Bar in Beijing and Tianjin; Paper in Beijing; Cholito in Tianjin; MinYuan 33 Hotel in Tianjin; and 3+1 Bedrooms in Beijing.",
           "status": "",
           "requestDemo": false
         }
@@ -172,6 +166,12 @@
       "framing": "",
       "offerings": [
         {
+          "title": "Café Sambal in Beijing — The Star",
+          "description": "",
+          "linkLabel": "Watch on YouTube",
+          "url": "https://www.youtube.com/watch?v=4k2VAiYRRkQ"
+        },
+        {
           "title": "18 Years of a Malaysian in Beijing — YouTube",
           "description": "",
           "linkLabel": "Watch on YouTube",
@@ -205,13 +205,20 @@
         "label": "Selected press archive",
         "available": true
       },
-      "cta": "Book a Discovery Call"
+      "cta": "Book a Discovery Call",
+      "featuredVideo": {
+        "title": "Café Sambal in Beijing",
+        "publisher": "The Star",
+        "url": "https://youtu.be/4k2VAiYRRkQ",
+        "id": "4k2VAiYRRkQ",
+        "thumbnail": "assets/images/star-cafe-sambal-beijing.jpg"
+      }
     },
     "principal": {
       "eyebrow": "About",
       "title": "A Career Built Around Food, People & Place",
       "designation": "John Paul Cho",
-      "biography": "Malaysia. I began with a small-scale food business and developed increasingly ambitious F&B concepts. During my Kuala Lumpur years, selected concepts associated with my work included Kapitan Club, Chilli Food Court at Isetan Lot 10, Vietnam House, LaChine and Café Gallerie. Beijing. From 2001, I developed Café Sambal and a cluster of hospitality and design-led projects in the Dongcheng/Gulou hutong area. Café Sambal was followed by Bed Bar, 3 + 1 Bedrooms and Paper. Shanghai. Café Sambal later expanded to Shanghai, continuing the focus on Malaysian cuisine, contemporary presentation and a distinctive hospitality environment. Today. I draw on the practical lessons of those years to help owners and entrepreneurs think through concepts, operating decisions, customer experience and business direction.",
+      "biography": "Malaysia. I began with a small-scale food business in Malaysia and developed increasingly ambitious F&B concepts during my Kuala Lumpur years. Beijing. From 2001, I developed Café Sambal and a cluster of hospitality and design-led projects in the Dongcheng/Gulou hutong area. Shanghai. Café Sambal later expanded to Shanghai, continuing the focus on Malaysian cuisine, contemporary presentation and a distinctive hospitality environment. Today. I draw on the practical lessons of those years to help owners and entrepreneurs think through concepts, operating decisions, customer experience and business direction.",
       "teamTitle": "How I Work With Clients",
       "teamDescription": "Listen first — understand the owner's ambition, constraints and real business problem. Challenge constructively — give an honest outside view without pretending there is one formula for every business. Connect the dots — look at concept, food, space, people, service, pricing, operations and customer experience together. Keep it practical — focus on decisions that can actually be implemented. Share the lessons — bring both successes and mistakes from decades in the industry into the conversation.",
       "portrait": {
@@ -224,8 +231,8 @@
     },
     "contact": {
       "eyebrow": "Contact",
-      "title": "Tell Me What You’re Building",
-      "intro": "Tell me about your project and the decisions you are working through.",
+      "title": "Let’s start a conversation.",
+      "intro": "If you are starting a new F&B venture, improving an existing business or considering expansion, I’m happy to hear what you are working on.",
       "fields": {
         "name": "Name",
         "contact": "Email",
@@ -260,6 +267,21 @@
         }
       ],
       "submit": "Continue to WhatsApp"
+    },
+    "philosophy": {
+      "title": "Philosophy",
+      "paragraphs": [
+        "A hospitality business should be more than a place to eat or stay.",
+        "It should have character, a clear identity and a memorable reason for people to return.",
+        "I am particularly interested in the relationship between food, people, place and atmosphere — and in helping business owners translate a good idea into an experience that customers can understand, enjoy and remember."
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "qualifications": [
+        "MBA — Azusa Pacific University, California",
+        "Electrical Engineering — National Taiwan University, Taiwan"
+      ]
     }
   },
   "contact": {
@@ -267,12 +289,13 @@
     "email": "chochonggee@gmail.com",
     "telegram": "",
     "facebook": "https://www.facebook.com/profile.php?id=61585646630223",
-    "instagram": "",
+    "instagram": "https://www.instagram.com/ChojohnPaul/",
     "quickContactLabel": "Contact",
     "menuTitle": "Choose how to reach me",
     "generalMessage": "Hello, I would like to discuss F&B and hospitality advisory or mentoring.",
-    "phone": "+60 11-2502 1346",
-    "whatsapp_display": "+60 11-2502 1346"
+    "phone": "+60 11 2502 1346",
+    "whatsapp_display": "+60 11 2502 1346",
+    "socialHandle": "@ChojohnPaul"
   },
   "assets": {
     "images": {},

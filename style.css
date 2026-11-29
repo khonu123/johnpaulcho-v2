@@ -1117,3 +1117,20 @@ h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;text-wrap:balance}
 /* Highlight the cited CCTV article excerpt, in both themes. */
 .offering-card .press-highlight{margin:.5rem 0 .75rem;line-height:1.65}
 .offering-card .press-highlight mark{background:#ffeb80;color:#262018;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.1em .2em}
+
+/* Featured media and end-of-page client portfolio. */
+.featured-media-section{background:var(--surface-soft)}
+.featured-video{max-width:860px;margin-inline:auto;min-width:0}
+.featured-video-frame{position:relative;aspect-ratio:16/9;background:#141414;border-radius:12px;overflow:hidden}
+.featured-video-frame iframe,.featured-video-play{width:100%;height:100%;display:block;border:0}
+.featured-video-play{position:relative;cursor:pointer;padding:0;background:#141414;color:#fff}
+.featured-video-play img{width:100%;height:100%;object-fit:contain;display:block}
+.featured-video-play-label{position:absolute;inset:auto auto 8% 50%;transform:translateX(-50%);display:flex;gap:.5rem;align-items:center;justify-content:center;min-height:48px;padding:.65rem 1.15rem;border-radius:999px;background:#171717;color:#fff;font-weight:700;white-space:nowrap}
+.featured-video-play:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.featured-video>.request-demo-link{display:inline-flex;align-items:center;min-height:48px;margin-top:.65rem}
+.portfolio-country-grid{grid-template-columns:minmax(0,1fr)}
+@media(min-width:768px){.portfolio-country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.portfolio-country-grid p{line-height:1.8;overflow-wrap:break-word}
+.philosophy-section .wrap{max-width:900px}.philosophy-section p{line-height:1.8}
+.education-list{padding-left:1.25rem;line-height:1.8}.education-list li+li{margin-top:.5rem}
+.contact-details{margin:1rem 0;overflow-wrap:anywhere}.contact-details p{margin:.35rem 0}

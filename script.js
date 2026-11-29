@@ -194,6 +194,18 @@
     });
   }
 
+  const featuredPlay = document.getElementById("featured-video-play");
+  if (featuredPlay) featuredPlay.addEventListener("click", function () {
+    const frame = document.createElement("iframe");
+    frame.src = "https://www.youtube-nocookie.com/embed/4k2VAiYRRkQ?autoplay=1";
+    frame.title = "The Star: Cafe Sambal in Beijing";
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    frame.allowFullscreen = true;
+    document.getElementById("featured-video-frame").replaceChildren(frame);
+    frame.focus();
+  }, { once: true });
+
   function renderPlaceholder(selector, image) {
     const wrapper = document.querySelector(selector);
     if (!wrapper || !image) return;
@@ -583,7 +595,7 @@
   async function loadSiteContent() {
     const status = document.getElementById("content-status");
     try {
-      const response = await fetch("./data/site-content.json?v=2.5.3", { cache: "no-store" });
+      const response = await fetch("./data/site-content.json?v=2.6.0", { cache: "no-store" });
       if (!response.ok) throw new Error("Content request failed");
       const data = await response.json();
       const page = data.homepage;
